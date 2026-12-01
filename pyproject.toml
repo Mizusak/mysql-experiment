@@ -1,0 +1,19 @@
+[project]
+name = "mysql-task"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Shizuku", email = "yeniyon194@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "pymysql>=1.2.4",
+]
+
+[project.scripts]
+mysql-task = "mysql_task.main:main"
+
+[build-system]
+requires = ["uv_build>=0.13.4,<0.14.0"]
+build-backend = "uv_build"
