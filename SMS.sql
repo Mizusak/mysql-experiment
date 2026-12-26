@@ -14,6 +14,7 @@ CREATE TABLE Student (
 -- 2. 课程表
 CREATE TABLE Course (
     Cno INT PRIMARY KEY COMMENT '课程号',
+    Cname VARCHAR(40) NOT NULL COMMENT '课程名',
     Cpno INT NULL COMMENT '先修课号',
     Ccredit INT COMMENT '学分',
     CONSTRAINT fk_course_cpno FOREIGN KEY (Cpno) REFERENCES Course(Cno) ON DELETE SET NULL
